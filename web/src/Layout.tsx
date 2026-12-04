@@ -33,11 +33,11 @@ export default function Layout(props: {
         ))}
       </nav>
       <div>
-        <header className="ax-top">
+        <div className="ax-top">
           <img className="ax-logo" src={LOGO} alt="" />
           <span className="ax-name">Afriplex AutoTrader</span>
-        </header>
-        <main className="ax-main">
+        </div>
+        <div className="ax-main">
           <div className="ax-pills">
             <span className="ax-pill">Solana</span>
             <span className="ax-pill">Research mode</span>
@@ -45,7 +45,7 @@ export default function Layout(props: {
             <span className="ax-pill ax-api" style={{ background: apiBg }}>{apiText}</span>
           </div>
           {props.children}
-        </main>
+        </div>
       </div>
       <nav className="ax-bottom" aria-label="Main">
         {NAV.map((n) => (

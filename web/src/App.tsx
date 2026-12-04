@@ -8,7 +8,9 @@ export default function App() {
   const [tab, setTab] = useState<Tab>("overview");
   return (
     <Layout tab={tab} setTab={setTab}>
-      {tab === "overview" ? <Overview /> : <Performance />}
+      <div key={tab} className="ax-view">
+        {tab === "overview" ? <Overview /> : <Performance />}
+      </div>
     </Layout>
   );
 }

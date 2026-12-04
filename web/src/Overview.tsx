@@ -53,19 +53,7 @@ export default function Overview() {
   const staleCandles = (sets.find((d) => d.name === "candles")?.file_age_seconds ?? 0) > 3600;
 
   return (
-    <div style={{ background: C.bg, color: C.text, minHeight: "100vh", padding: 14,
-      fontFamily: "system-ui, sans-serif", maxWidth: 640, margin: "0 auto" }}>
-      <h2 style={{ margin: "4px 0 10px" }}>Afriplex AutoTrader</h2>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12, fontSize: 12 }}>
-        {["Solana", "Research mode", "Paper only"].map((t) => (
-          <span key={t} style={{ border: "1px solid " + C.line, borderRadius: 99, padding: "3px 10px" }}>{t}</span>
-        ))}
-        <span style={{ borderRadius: 99, padding: "3px 10px", color: "#000",
-          background: online === null ? C.mute : online ? C.green : C.red }}>
-          {online === null ? "Connecting..." : online ? "API connected" : "API disconnected"}
-        </span>
-      </div>
-
+    <div style={{ color: C.text, fontFamily: "system-ui, sans-serif" }}>
       {online === false && (
         <div style={{ ...card, borderColor: C.red }}>
           Cannot reach the API at 127.0.0.1:8000. Start it with <code>python web/api/server.py</code>. No data is shown.

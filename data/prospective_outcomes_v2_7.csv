@@ -1,0 +1,3 @@
+signal_time_utc,direction,signal_price,outcome_time_utc,outcome_price,candles_forward,directional_return_pct,outcome,status
+2026-12-02T09:10:00+00:00,REJECT,72.72000122,,,0,,NOT_APPLICABLE,NON_DIRECTIONAL
+2026-12-02T17:55:00+00:00,WAIT,72.05999756,,,0,,NOT_APPLICABLE,NON_DIRECTIONAL

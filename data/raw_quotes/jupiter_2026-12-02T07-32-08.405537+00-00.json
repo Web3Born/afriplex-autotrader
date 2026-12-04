@@ -1,0 +1,77 @@
+{
+  "swapType": "aggregator",
+  "inAmount": "10000000",
+  "outAmount": "723356",
+  "otherAmountThreshold": "723356",
+  "swapMode": "ExactIn",
+  "slippageBps": 0,
+  "priceImpactPct": "-0.00017894219062621452",
+  "routePlan": [
+    {
+      "percent": 2.94,
+      "bps": 294,
+      "usdValue": 0.021258310960736583,
+      "swapInfo": {
+        "ammKey": "8FnX3xo2yYw3EUE6w3nQA4GfXGS9wpK6oj3veJpbFzLo",
+        "label": "BisonFi",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "inAmount": "294169",
+        "outAmount": "21281"
+      }
+    },
+    {
+      "percent": 97.06,
+      "bps": 9706,
+      "usdValue": 0.7018134904248614,
+      "swapInfo": {
+        "ammKey": "FJnaiidSLXFweWkgbinxEHRykVHsnkzDcYbNDR3RF5LN",
+        "label": "BisonFi",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "inAmount": "9705831",
+        "outAmount": "702857"
+      }
+    },
+    {
+      "percent": 100,
+      "bps": 10000,
+      "usdValue": 0.7018134904248614,
+      "swapInfo": {
+        "ammKey": "8kvGYkeqDnb21b2BnSb9BMS2gJSfqF91EhpvAtzExCfM",
+        "label": "Meteora DLMM",
+        "inputMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "inAmount": "702857",
+        "outAmount": "702219"
+      }
+    }
+  ],
+  "feeMint": "So11111111111111111111111111111111111111112",
+  "feeBps": 2,
+  "platformFee": {
+    "feeBps": 2,
+    "feeMint": "So11111111111111111111111111111111111111112"
+  },
+  "signatureFeeLamports": 0,
+  "signatureFeePayer": null,
+  "prioritizationFeeLamports": 0,
+  "prioritizationFeePayer": null,
+  "rentFeeLamports": 0,
+  "rentFeePayer": null,
+  "transaction": null,
+  "gasless": false,
+  "jitOptimized": false,
+  "taker": null,
+  "inputMint": "So11111111111111111111111111111111111111112",
+  "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "router": "metis",
+  "guaranteedPrice": false,
+  "requestId": "01a235aa-fd3a-75b2-a407-00ea44c0c133",
+  "inUsdValue": 0.7232012125948433,
+  "outUsdValue": 0.723071801385598,
+  "swapUsdValue": 0.723071801385598,
+  "priceImpact": -0.017894219062621453,
+  "mode": "ultra",
+  "totalTime": 49
+}

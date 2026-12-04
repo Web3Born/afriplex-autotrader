@@ -1,0 +1,2 @@
+analysis_time_utc,candle_time_utc,candle_age_minutes,pool_snapshot_time_utc,pool_age_minutes,close,buy_score,sell_score,signal,reason,rsi14,momentum5_pct,momentum12_pct,atr_pct,volatility,max_pool_liquidity_usd,pool_count,liquidity_quality
+2026-12-02T09:23:20.001832+00:00,2026-12-02T09:10:00+00:00,13.33,2026-12-02T09:15:26.083509+00:00,7.9,72.72000122,15.0,28.75,WAIT,No sufficiently strong directional agreement,46.39675243,-0.3699091,-0.72354782,0.21851752,NORMAL,19209803.22,30,STRONG

@@ -1,0 +1,32 @@
+{
+  "id": "cf614f66-ee82-469a-982f-e5a55237321c",
+  "success": true,
+  "version": "V1",
+  "data": {
+    "swapType": "BaseIn",
+    "inputMint": "So11111111111111111111111111111111111111112",
+    "inputAmount": "10000000",
+    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outputAmount": "723784",
+    "otherAmountThreshold": "720165",
+    "slippageBps": 50,
+    "priceImpactPct": 0,
+    "referrerAmount": "0",
+    "actualInputAmount": "10000000",
+    "routePlan": [
+      {
+        "poolId": "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "feeMint": "So11111111111111111111111111111111111111112",
+        "feeRate": 1,
+        "feeAmount": "1000",
+        "remainingAccounts": [
+          "EzRiJKG9fc3MTHdfDc8Mds37VvSjFqXh6hafvcKtKjUw",
+          "89eAjNzoGwDTtHnJn2gQc3yL6matPmgc5czCoRDVoB1F"
+        ],
+        "lastPoolPriceX64": "4963015424671922620"
+      }
+    ]
+  }
+}

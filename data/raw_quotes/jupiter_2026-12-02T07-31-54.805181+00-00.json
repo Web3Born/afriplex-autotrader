@@ -1,0 +1,64 @@
+{
+  "swapMode": "ExactIn",
+  "inputMint": "So11111111111111111111111111111111111111112",
+  "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "inAmount": "10000000",
+  "outAmount": "723672",
+  "priceImpactPct": "0.0004250324019019009",
+  "routePlan": [
+    {
+      "percent": 100,
+      "bps": 10000,
+      "usdValue": 0.7233876772326744,
+      "swapInfo": {
+        "ammKey": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "label": "Whirlpools",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "inAmount": "9998000",
+        "outAmount": "33586903089"
+      }
+    },
+    {
+      "percent": 100,
+      "bps": 10000,
+      "usdValue": 0.7233876772326744,
+      "swapInfo": {
+        "ammKey": "G7mw1d83ismcQJKkzt62Ug4noXCjVhu3eV7U5EMgge6Z",
+        "label": "Raydium AMM",
+        "inputMint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "inAmount": "33586887313",
+        "outAmount": "723672"
+      }
+    }
+  ],
+  "feeMint": "So11111111111111111111111111111111111111112",
+  "feeBps": 2,
+  "platformFee": {
+    "feeBps": 2,
+    "feeMint": "So11111111111111111111111111111111111111112"
+  },
+  "swapType": "aggregator",
+  "router": "dflow",
+  "guaranteedPrice": false,
+  "gasless": false,
+  "jitOptimized": false,
+  "signatureFeeLamports": 0,
+  "signatureFeePayer": null,
+  "prioritizationFeeLamports": 0,
+  "prioritizationFeePayer": null,
+  "rentFeeLamports": 0,
+  "rentFeePayer": null,
+  "requestId": "01a235aa-c868-75f9-8a70-d34c167b843b",
+  "taker": null,
+  "transaction": null,
+  "slippageBps": 0,
+  "otherAmountThreshold": "723672",
+  "inUsdValue": 0.7230803446570168,
+  "outUsdValue": 0.7233876772326744,
+  "swapUsdValue": 0.7233876772326744,
+  "priceImpact": 0.04250324019019009,
+  "mode": "ultra",
+  "totalTime": 47
+}

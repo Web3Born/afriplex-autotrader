@@ -1,0 +1,2 @@
+timestamp,route,starting_usdc,final_usdc,gross_pnl,estimated_cost,net_pnl,net_return_percent,status
+2026-12-02T06:58:06.532729+00:00,TEST PAPER TRADE,1.0,1.002,0.002,0.001,0.001,0.1,PAPER ONLY

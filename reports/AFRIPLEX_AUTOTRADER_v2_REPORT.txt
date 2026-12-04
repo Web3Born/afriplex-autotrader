@@ -1,0 +1,39 @@
+AFRIPLEX AUTOTRADER v2.0
+HISTORICAL PERFORMANCE REPORT
+=============================================
+
+Research observations: 120
+No real transactions executed.
+
+ROUTE PERFORMANCE
+---------------------------------------------
+
+Jupiter -> Jupiter
+Observations: 30
+Positive: 3
+Negative: 27
+Average return: -0.02665%
+
+Jupiter -> Raydium
+Observations: 30
+Positive: 0
+Negative: 30
+Average return: -0.02591%
+
+Raydium -> Jupiter
+Observations: 30
+Positive: 7
+Negative: 23
+Average return: -0.01333%
+
+Raydium -> Raydium
+Observations: 30
+Positive: 9
+Negative: 21
+Average return: -0.00424%
+
+IMPORTANT
+These are historical simulated quote results, not guaranteed
+executable prices or proof of profitability. Real network fees,
+slippage and other execution costs remain to be measured.
+Do not risk real funds based on these results.

@@ -1,0 +1,43 @@
+{
+  "id": "b5868afa-da6b-4cd8-8455-3e693ae7400f",
+  "success": true,
+  "version": "V1",
+  "data": {
+    "swapType": "BaseIn",
+    "inputMint": "So11111111111111111111111111111111111111112",
+    "inputAmount": "10000000",
+    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outputAmount": "723701",
+    "otherAmountThreshold": "720082",
+    "slippageBps": 50,
+    "priceImpactPct": 0,
+    "referrerAmount": "0",
+    "actualInputAmount": "10000000",
+    "routePlan": [
+      {
+        "poolId": "3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "feeMint": "So11111111111111111111111111111111111111112",
+        "feeRate": 1,
+        "feeAmount": "1000",
+        "remainingAccounts": [
+          "FT455QZEK7eXdMQwrQaPFSf6EHr6PD1xFhkdqyZwDNwJ"
+        ],
+        "lastPoolPriceX64": "4965420132565699135"
+      },
+      {
+        "poolId": "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU",
+        "inputMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "feeMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "feeRate": 1,
+        "feeAmount": "73",
+        "remainingAccounts": [
+          "2CntbsRKrr4an5zekGb8WZyPyPzbXv9R2CErrRQSQVo2"
+        ],
+        "lastPoolPriceX64": "18455793356447099339"
+      }
+    ]
+  }
+}

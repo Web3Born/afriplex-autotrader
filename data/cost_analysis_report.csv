@@ -1,0 +1,19 @@
+source,route,trade_size_usdc,samples,positive,negative,average_return_pct,median_return_pct,best_return_pct,worst_return_pct,average_final_usdc,average_break_even_gap_usdc,required_improvement_pct
+bidirectional_validation.csv,Jupiter -> Raydium,1 USDC,20,1,19,-0.02462,-0.0248,0.003,-0.0373,0.9997538,0.0002462,0.02462
+bidirectional_validation.csv,Raydium -> Jupiter,1 USDC,20,0,20,-0.025645,-0.0268,-0.0037,-0.0461,0.99974355,0.00025645,0.025645
+same_provider_benchmark.csv,Jupiter -> Jupiter,1 USDC,20,0,20,-0.036935,-0.0352,-0.0257,-0.0638,0.99963065,0.00036935,0.036935
+same_provider_benchmark.csv,Jupiter -> Raydium,1 USDC,20,0,20,-0.029405,-0.03005,-0.0115,-0.0405,0.99970595,0.00029405,0.029405
+same_provider_benchmark.csv,Raydium -> Jupiter,1 USDC,20,0,20,-0.022085,-0.0234,-0.0102,-0.0331,0.99977915,0.00022085,0.022085
+same_provider_benchmark.csv,Raydium -> Raydium,1 USDC,20,1,19,-0.01596,-0.01815,0.0003,-0.0208,0.9998404,0.0001596,0.01596
+size_sensitivity.csv,Jupiter API -> Jupiter API,1 USDC,1,0,1,-0.0452,-0.0452,-0.0452,-0.0452,0.999548,0.000452,0.0452
+size_sensitivity.csv,Jupiter API -> Jupiter API,10 USDC,1,0,1,-0.01669,-0.01669,-0.01669,-0.01669,9.998331,0.001669,0.01669
+size_sensitivity.csv,Jupiter API -> Jupiter API,5 USDC,1,0,1,-0.0025,-0.0025,-0.0025,-0.0025,4.999875,0.000125,0.0025
+size_sensitivity.csv,Jupiter API -> Raydium API,1 USDC,1,0,1,-0.0311,-0.0311,-0.0311,-0.0311,0.999689,0.000311,0.0311
+size_sensitivity.csv,Jupiter API -> Raydium API,10 USDC,1,0,1,-0.02725,-0.02725,-0.02725,-0.02725,9.997275,0.002725,0.02725
+size_sensitivity.csv,Jupiter API -> Raydium API,5 USDC,1,0,1,-0.0153,-0.0153,-0.0153,-0.0153,4.999235,0.000765,0.0153
+size_sensitivity.csv,Raydium API -> Jupiter API,1 USDC,1,0,1,-0.0282,-0.0282,-0.0282,-0.0282,0.999718,0.000282,0.0282
+size_sensitivity.csv,Raydium API -> Jupiter API,10 USDC,1,0,1,-0.01342,-0.01342,-0.01342,-0.01342,9.998658,0.001342,0.01342
+size_sensitivity.csv,Raydium API -> Jupiter API,5 USDC,1,0,1,-0.02832,-0.02832,-0.02832,-0.02832,4.998584,0.001416,0.02832
+size_sensitivity.csv,Raydium API -> Raydium API,1 USDC,1,0,1,-0.0187,-0.0187,-0.0187,-0.0187,0.999813,0.000187,0.0187
+size_sensitivity.csv,Raydium API -> Raydium API,10 USDC,1,0,1,-0.02448,-0.02448,-0.02448,-0.02448,9.997552,0.002448,0.02448
+size_sensitivity.csv,Raydium API -> Raydium API,5 USDC,1,0,1,-0.02346,-0.02346,-0.02346,-0.02346,4.998827,0.001173,0.02346

@@ -1,0 +1,64 @@
+{
+  "swapType": "aggregator",
+  "inAmount": "10000000",
+  "outAmount": "723119",
+  "otherAmountThreshold": "723119",
+  "swapMode": "ExactIn",
+  "slippageBps": 0,
+  "priceImpactPct": "-0.00009401448143160218",
+  "routePlan": [
+    {
+      "percent": 5.56,
+      "bps": 556,
+      "usdValue": 0.04018855809222284,
+      "swapInfo": {
+        "ammKey": "8VXj6uz61v8yAu7m9pVEYNYjJwjK7WfFbRCs3YyXY6Bb",
+        "label": "PancakeSwap",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "inAmount": "556415",
+        "outAmount": "40247"
+      }
+    },
+    {
+      "percent": 94.44,
+      "bps": 9444,
+      "usdValue": 0.6826272349333679,
+      "swapInfo": {
+        "ammKey": "H73R1rq7zb5zsihFfX8BntMdLbFKQL8PPPgSWwdyyJj4",
+        "label": "Meteora DLMM",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "inAmount": "9443585",
+        "outAmount": "683016"
+      }
+    }
+  ],
+  "feeMint": "So11111111111111111111111111111111111111112",
+  "feeBps": 2,
+  "platformFee": {
+    "feeBps": 2,
+    "feeMint": "So11111111111111111111111111111111111111112"
+  },
+  "signatureFeeLamports": 0,
+  "signatureFeePayer": null,
+  "prioritizationFeeLamports": 0,
+  "prioritizationFeePayer": null,
+  "rentFeeLamports": 0,
+  "rentFeePayer": null,
+  "transaction": null,
+  "gasless": false,
+  "jitOptimized": false,
+  "taker": null,
+  "inputMint": "So11111111111111111111111111111111111111112",
+  "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "router": "metis",
+  "guaranteedPrice": false,
+  "requestId": "01a23591-c36c-7448-b902-84748eb1d799",
+  "inUsdValue": 0.7228837545669117,
+  "outUsdValue": 0.7228157930255907,
+  "swapUsdValue": 0.7228157930255907,
+  "priceImpact": -0.009401448143160218,
+  "mode": "ultra",
+  "totalTime": 45
+}

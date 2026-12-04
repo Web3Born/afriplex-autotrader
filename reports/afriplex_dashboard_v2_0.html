@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afriplex AutoTrader v2.0</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b1020; color: #e8edf7;
+font-family: Arial, sans-serif; }
+main { max-width: 1100px; margin: auto; padding: 22px; }
+header { padding: 24px 0; border-bottom: 1px solid #29334b; }
+h1 { margin: 0 0 8px; font-size: 27px; }
+h2 { margin-top: 32px; font-size: 19px; }
+.muted { color: #9eabc2; font-size: 13px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+gap: 12px; margin: 22px 0; }
+.card { background: #151e33; border: 1px solid #29334b;
+border-radius: 12px; padding: 16px; }
+.number { font-size: 25px; font-weight: bold; margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; min-width: 650px; }
+.wrap { overflow-x: auto; background: #151e33; border-radius: 10px;
+border: 1px solid #29334b; }
+th,td { text-align: left; padding: 12px 10px; border-bottom: 1px solid #29334b;
+font-size: 13px; white-space: nowrap; }
+th { color: #aebbd2; background: #1b2740; }
+.warning { margin-top: 24px; padding: 16px; border: 1px solid #8b6632;
+background: #2b2418; border-radius: 10px; line-height: 1.55; }
+footer { margin: 30px 0 10px; color: #8492aa; font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="muted">AFRIPLEX BLOCKCHAIN LAB · RESEARCH PROJECT</div>
+<h1>AutoTrader v2.0</h1>
+<div class="muted">Historical performance dashboard · Generated 2026-12-02 07:56 UTC</div>
+</header>
+
+<div class="cards">
+<div class="card"><div class="muted">Successful observations</div>
+<div class="number">120</div></div>
+<div class="card"><div class="muted">Positive observations</div>
+<div class="number">19</div></div>
+<div class="card"><div class="muted">Negative observations</div>
+<div class="number">101</div></div>
+<div class="card"><div class="muted">Overall average return</div>
+<div class="number">-0.01753%</div></div>
+</div>
+
+<h2>1. Controlled research — v1.8</h2>
+<p class="muted">Route performance across the recorded 30-round test per route.
+Returns are simulated quote results, not executed trades.</p>
+<div class="wrap"><table>
+<thead><tr><th>Route</th><th>Samples</th><th>Positive</th><th>Negative</th>
+<th>Average</th><th>Median</th><th>Best</th><th>Worst</th></tr></thead>
+<tbody><tr><td>Jupiter -&gt; Jupiter</td><td>30</td><td>3</td><td>27</td><td>-0.02665%</td><td>-0.03005%</td><td>+0.03200%</td><td>-0.04840%</td></tr>
+<tr><td>Jupiter -&gt; Raydium</td><td>30</td><td>0</td><td>30</td><td>-0.02591%</td><td>-0.02665%</td><td>-0.01120%</td><td>-0.03560%</td></tr>
+<tr><td>Raydium -&gt; Jupiter</td><td>30</td><td>7</td><td>23</td><td>-0.01333%</td><td>-0.01425%</td><td>+0.02870%</td><td>-0.04280%</td></tr>
+<tr><td>Raydium -&gt; Raydium</td><td>30</td><td>9</td><td>21</td><td>-0.00424%</td><td>-0.00415%</td><td>+0.03810%</td><td>-0.02920%</td></tr></tbody>
+</table></div>
+
+<h2>2. Hypothetical extra-cost sensitivity — v1.9</h2>
+<p class="muted">Each cost is an assumed additional USDC cost per $1 starting amount.
+These are scenarios, not measured network fees.</p>
+<div class="wrap"><table>
+<thead><tr><th>Route</th><th>Extra cost</th><th>Samples</th>
+<th>Profitable</th><th>Unprofitable</th><th>Average return</th></tr></thead>
+<tbody><tr><td>Jupiter -&gt; Jupiter</td><td>$0.0000</td><td>30</td><td>3</td><td>27</td><td>-0.02665%</td></tr>
+<tr><td>Jupiter -&gt; Jupiter</td><td>$0.0001</td><td>30</td><td>2</td><td>28</td><td>-0.03665%</td></tr>
+<tr><td>Jupiter -&gt; Jupiter</td><td>$0.0005</td><td>30</td><td>0</td><td>30</td><td>-0.07665%</td></tr>
+<tr><td>Jupiter -&gt; Jupiter</td><td>$0.0010</td><td>30</td><td>0</td><td>30</td><td>-0.12665%</td></tr>
+<tr><td>Jupiter -&gt; Jupiter</td><td>$0.0050</td><td>30</td><td>0</td><td>30</td><td>-0.52665%</td></tr>
+<tr><td>Jupiter -&gt; Raydium</td><td>$0.0000</td><td>30</td><td>0</td><td>30</td><td>-0.02591%</td></tr>
+<tr><td>Jupiter -&gt; Raydium</td><td>$0.0001</td><td>30</td><td>0</td><td>30</td><td>-0.03591%</td></tr>
+<tr><td>Jupiter -&gt; Raydium</td><td>$0.0005</td><td>30</td><td>0</td><td>30</td><td>-0.07591%</td></tr>
+<tr><td>Jupiter -&gt; Raydium</td><td>$0.0010</td><td>30</td><td>0</td><td>30</td><td>-0.12591%</td></tr>
+<tr><td>Jupiter -&gt; Raydium</td><td>$0.0050</td><td>30</td><td>0</td><td>30</td><td>-0.52591%</td></tr>
+<tr><td>Raydium -&gt; Jupiter</td><td>$0.0000</td><td>30</td><td>7</td><td>23</td><td>-0.01333%</td></tr>
+<tr><td>Raydium -&gt; Jupiter</td><td>$0.0001</td><td>30</td><td>4</td><td>26</td><td>-0.02333%</td></tr>
+<tr><td>Raydium -&gt; Jupiter</td><td>$0.0005</td><td>30</td><td>0</td><td>30</td><td>-0.06333%</td></tr>
+<tr><td>Raydium -&gt; Jupiter</td><td>$0.0010</td><td>30</td><td>0</td><td>30</td><td>-0.11333%</td></tr>
+<tr><td>Raydium -&gt; Jupiter</td><td>$0.0050</td><td>30</td><td>0</td><td>30</td><td>-0.51333%</td></tr>
+<tr><td>Raydium -&gt; Raydium</td><td>$0.0000</td><td>30</td><td>9</td><td>21</td><td>-0.00424%</td></tr>
+<tr><td>Raydium -&gt; Raydium</td><td>$0.0001</td><td>30</td><td>5</td><td>25</td><td>-0.01424%</td></tr>
+<tr><td>Raydium -&gt; Raydium</td><td>$0.0005</td><td>30</td><td>0</td><td>30</td><td>-0.05424%</td></tr>
+<tr><td>Raydium -&gt; Raydium</td><td>$0.0010</td><td>30</td><td>0</td><td>30</td><td>-0.10424%</td></tr>
+<tr><td>Raydium -&gt; Raydium</td><td>$0.0050</td><td>30</td><td>0</td><td>30</td><td>-0.50424%</td></tr></tbody>
+</table></div>
+
+<div class="warning">
+<strong>Research warning</strong><br>
+This dashboard does not demonstrate a profitable trading strategy.
+Quotes were collected sequentially and are not guaranteed executable prices.
+Actual network fees, priority fees, account setup costs, slippage and failed
+transactions have not all been measured. No transactions were executed.
+Do not use these results as a reason to risk real funds.
+</div>
+
+<footer>
+Afriplex AutoTrader · Version 2.0 · Data sources: v1.8 controlled research
+and v1.9 cost sensitivity · Research only
+</footer>
+</main>
+</body>
+</html>

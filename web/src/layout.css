@@ -65,3 +65,33 @@ body{margin:0;background:var(--bg)}
   .ax-side .ax-logo{height:64px;width:64px;margin:0 8px 10px}
   .ax-sidefoot{margin-top:auto;padding:12px}
 }
+.banner{border:1px solid var(--line);background:linear-gradient(90deg,#0d2a3a,#0d1b2f);border-radius:12px;padding:12px 14px;margin-bottom:14px;font-size:13px;color:#b9d6e8;line-height:1.5}
+.banner b{color:var(--em)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--bg);padding:4px;border-radius:12px;margin:10px 0}
+.seg button{border:0;border-radius:9px;padding:11px 0;font:700 14px Manrope,system-ui,sans-serif;color:var(--mu);background:none;cursor:pointer;transition:background .2s,color .2s}
+.seg button.on.buy{background:var(--em);color:#04140d}
+.seg button.on.sell{background:var(--rd);color:#fff}
+.fld{display:block;margin-top:10px}
+.fld span{display:block;color:var(--mu);font-size:12px;font-weight:500;margin-bottom:4px}
+.inp{width:100%;box-sizing:border-box;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px;color:var(--tx);font:600 15px Manrope,system-ui,sans-serif}
+.inp:focus{outline:2px solid var(--em);outline-offset:0}
+.inp:disabled{opacity:.5}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chips{display:flex;gap:6px;margin-top:8px}
+.chip{flex:1;border:1px solid var(--line);background:none;color:var(--mu);border-radius:99px;padding:7px 0;font:600 12px Manrope,system-ui,sans-serif;cursor:pointer}
+.chip:hover{border-color:var(--em);color:var(--em)}
+.btn{width:100%;border:0;border-radius:12px;padding:14px 0;margin-top:14px;font:700 15px Manrope,system-ui,sans-serif;cursor:pointer;color:#04140d;background:var(--em);transition:transform .15s,opacity .2s}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.5;cursor:default}
+.btn.sell{background:var(--rd);color:#fff}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--mu)}
+.msg{margin-top:10px;font-size:13px;font-weight:600}
+.msg.ok{color:var(--em)}
+.msg.bad{color:var(--rd)}
+.up{color:var(--em)}
+.dn{color:var(--rd)}
+.scroll{overflow-x:auto}
+table.log{width:100%;border-collapse:collapse;font-size:13px}
+.log th{color:var(--mu);font-weight:500;text-align:right;padding:6px 4px}
+.log td{text-align:right;padding:8px 4px;border-top:1px solid var(--line)}
+.log th:first-child,.log td:first-child{text-align:left}

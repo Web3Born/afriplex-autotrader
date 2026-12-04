@@ -3,9 +3,10 @@ import type { ReactNode } from "react";
 import { getHealth } from "./api";
 import "./layout.css";
 
-export type Tab = "overview" | "performance";
+export type Tab = "overview" | "trade" | "performance";
 const NAV: { id: Tab; label: string }[] = [
   { id: "overview", label: "Overview" },
+  { id: "trade", label: "Trade" },
   { id: "performance", label: "Performance" },
 ];
 const LOGO = "/afriplex-autotrader-logo.png";

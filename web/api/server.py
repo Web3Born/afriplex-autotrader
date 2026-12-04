@@ -26,6 +26,8 @@ def cors(resp):
     origin = request.headers.get("Origin")
     if origin in ALLOWED_ORIGINS:
         resp.headers["Access-Control-Allow-Origin"] = origin
+        resp.headers["Access-Control-Allow-Methods"] = "GET, POST, OPTIONS"
+        resp.headers["Access-Control-Allow-Headers"] = "Content-Type"
     return resp
 
 def meta(name):
@@ -59,6 +61,9 @@ def dataset(name):
         rows = list(csv.DictReader(f))
     return jsonify(meta=meta(name), total_rows=len(rows),
                    returned=min(limit, len(rows)), rows=rows[-limit:])
+
+from paper import bp
+app.register_blueprint(bp)
 
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=8000)

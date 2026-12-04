@@ -20,32 +20,35 @@ export default function Layout(props: {
       .catch(() => setOnline(false));
   }, []);
 
-  const apiBg = online === null ? "#8aa0bd" : online ? "#10b981" : "#ef4444";
-  const apiText = online === null ? "Connecting..." : online ? "API connected" : "API disconnected";
+  const color = online === null ? "#8da2bb" : online ? "#10b981" : "#ef4444";
+  const text = online === null ? "Connecting" : online ? "API connected" : "API offline";
+  const status = (
+    <span className="ax-status">
+      <i className="ax-dot" style={{ background: color }} />{text}
+    </span>
+  );
 
   return (
     <div className="ax-root">
       <nav className="ax-side" aria-label="Main">
         <img className="ax-logo" src={LOGO} alt="Afriplex AutoTrader" />
+        <div className="ax-sub" style={{ margin: "0 8px 14px" }}>Solana research, paper trading only</div>
         {NAV.map((n) => (
           <button key={n.id} className="ax-link" onClick={() => props.setTab(n.id)}
             aria-current={props.tab === n.id ? "page" : undefined}>{n.label}</button>
         ))}
+        <div className="ax-sidefoot">{status}</div>
       </nav>
       <div>
         <div className="ax-top">
           <img className="ax-logo" src={LOGO} alt="" />
-          <span className="ax-name">Afriplex AutoTrader</span>
-        </div>
-        <div className="ax-main">
-          <div className="ax-pills">
-            <span className="ax-pill">Solana</span>
-            <span className="ax-pill">Research mode</span>
-            <span className="ax-pill">Paper only</span>
-            <span className="ax-pill ax-api" style={{ background: apiBg }}>{apiText}</span>
+          <div className="ax-brand">
+            <div className="ax-name">Afriplex AutoTrader</div>
+            <div className="ax-sub">Solana research, paper only</div>
           </div>
-          {props.children}
+          {status}
         </div>
+        <div className="ax-main">{props.children}</div>
       </div>
       <nav className="ax-bottom" aria-label="Main">
         {NAV.map((n) => (

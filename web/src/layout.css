@@ -53,3 +53,15 @@ body{margin:0;background:var(--bg)}
   .kpis{grid-template-columns:repeat(4,1fr)}
   .duo{grid-template-columns:1fr 1fr}
 }
+.ax-top{padding:12px 16px;gap:12px;backdrop-filter:blur(8px);background:rgba(7,17,31,.92)}
+.ax-logo{height:44px;width:44px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.ax-brand{flex:1;min-width:0}
+.ax-name{font-weight:800;font-size:16px;letter-spacing:-.01em;line-height:1.2}
+.ax-sub{color:var(--mu);font-size:12px;font-weight:500;margin-top:2px}
+.ax-status{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--mu);white-space:nowrap}
+.ax-dot{width:8px;height:8px;border-radius:50%;display:inline-block;box-shadow:0 0 0 3px rgba(16,185,129,.15)}
+.ax-main{padding-top:16px}
+@media (min-width:900px){
+  .ax-side .ax-logo{height:64px;width:64px;margin:0 8px 10px}
+  .ax-sidefoot{margin-top:auto;padding:12px}
+}

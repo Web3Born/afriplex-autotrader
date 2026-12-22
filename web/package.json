@@ -20,5 +20,8 @@
     "@vitejs/plugin-react": "latest",
     "typescript": "^5.9.3",
     "vite": "latest"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

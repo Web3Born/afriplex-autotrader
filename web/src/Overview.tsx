@@ -103,8 +103,8 @@ export default function Overview() {
         </div>
         <Chart values={closes} />
         <div className="hero-foot"><span>{fmt(first)}</span><span>{fmt(last)}</span></div>
-        <div className="alert">Historical snapshot, not live. {stale ? "Data is stale." : "Data is recent."}</div>
-        <div className="alert">Data quality: volume is 0 in this dataset, so no volume chart is shown.</div>
+        {candleAge !== undefined && <div className="alert">Historical snapshot, not live. {stale ? "Data is stale." : "Data is recent."}</div>}
+        {closes.length > 0 && <div className="alert">Data quality: volume is 0 in this dataset, so no volume chart is shown.</div>}
       </section>
 
       <div className="kpis">

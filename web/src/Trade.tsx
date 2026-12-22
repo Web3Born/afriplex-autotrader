@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { getPaperState, placeOrder, resetPaper } from "./api";
+import { getPaperState, placeOrder, resetPaper, isDemo } from "./api";
 import type { PaperState } from "./api";
 import Replay from "./Replay";
 
@@ -56,7 +56,7 @@ export default function Trade() {
     try {
       await resetPaper();
       setConfirmReset(false);
-      setMsg({ ok: true, text: "Account reset. The old ledger was saved as a backup file." });
+      setMsg({ ok: true, text: isDemo ? "Account reset." : "Account reset. The old ledger was saved as a backup file." });
       load();
     } catch {
       setMsg({ ok: false, text: "Reset failed." });

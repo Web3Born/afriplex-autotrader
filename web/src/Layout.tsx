@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
-import { getHealth } from "./api";
+import { getHealth, isDemo } from "./api";
 import "./layout.css";
 
 export type Tab = "overview" | "trade" | "performance";
@@ -22,7 +22,7 @@ export default function Layout(props: {
   }, []);
 
   const color = online === null ? "#8da2bb" : online ? "#10b981" : "#ef4444";
-  const text = online === null ? "Connecting" : online ? "API connected" : "API offline";
+  const text = online === null ? "Connecting" : online ? (isDemo ? "Static demo" : "API connected") : "API offline";
   const status = (
     <span className="ax-status">
       <i className="ax-dot" style={{ background: color }} />{text}

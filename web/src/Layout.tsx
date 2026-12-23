@@ -32,7 +32,7 @@ export default function Layout(props: {
   return (
     <div className="ax-root">
       <nav className="ax-side" aria-label="Main">
-        <img className="ax-logo" src={LOGO} alt="Afriplex AutoTrader" />
+        <img className="ax-logo" src={LOGO} alt="AutoTrader" />
         <div className="ax-sub" style={{ margin: "0 8px 14px" }}>Solana research, paper trading only</div>
         {NAV.map((n) => (
           <button key={n.id} className="ax-link" onClick={() => props.setTab(n.id)}
@@ -44,7 +44,7 @@ export default function Layout(props: {
         <div className="ax-top">
           <img className="ax-logo" src={LOGO} alt="" />
           <div className="ax-brand">
-            <div className="ax-name">Afriplex AutoTrader</div>
+            <div className="ax-name">AutoTrader</div>
             <div className="ax-sub">Solana research, paper only</div>
           </div>
           {status}
